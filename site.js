@@ -28,6 +28,13 @@
     run();
   }
 
+  // chat chooser
+  var wb = document.querySelector('.wa-wrap .wa-float'), wm = document.getElementById('wa-menu');
+  if (wb && wm) {
+    wb.addEventListener('click', function (e) { e.stopPropagation(); wm.hidden = !wm.hidden; wb.setAttribute('aria-expanded', wm.hidden ? 'false' : 'true'); });
+    document.addEventListener('click', function (e) { if (!wm.hidden && !wm.contains(e.target)) { wm.hidden = true; wb.setAttribute('aria-expanded', 'false'); } });
+  }
+
   // skills filter
   var sk = document.getElementById('sk');
   if (sk) [].forEach.call(document.querySelectorAll('.sk-chips .chip'), function (ch) {
