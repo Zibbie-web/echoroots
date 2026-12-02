@@ -28,14 +28,24 @@
     run();
   }
 
-  // proverb of the week on the home page (changes every week)
+  // proverb of the week (changes every week)
   var box = document.getElementById('pv-week');
   if (box) {
     fetch('proverbs.json').then(function (r) { return r.json(); }).then(function (all) {
-      var week = Math.floor(Date.now() / 604800000), p = all[week % all.length];
+      var p = all[Math.floor(Date.now() / 604800000) % all.length];
       box.querySelector('.pvw-sn').textContent = p[0];
       box.querySelector('.pvw-en').textContent = '“' + p[1] + '”';
       box.querySelector('.pvw-mean').textContent = p[2];
     }).catch(function () {});
   }
+
+  // quote form -> WhatsApp message
+  var f = document.getElementById('quote-form');
+  if (f) f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(f);
+    var msg = 'Hello EchoRoots, I would like a quote.\n\nName: ' + d.get('name') + '\nService: ' + d.get('service') +
+      (d.get('budget') ? '\nBudget: $' + d.get('budget') : '') + '\n\n' + d.get('details');
+    window.open('https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(msg), '_blank');
+  });
 })();

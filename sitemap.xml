@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://echoroots.org/</loc></url>
-  <url><loc>https://echoroots.org/about.html</loc></url>
-  <url><loc>https://echoroots.org/proverbs.html</loc></url>
-  <url><loc>https://echoroots.org/learn.html</loc></url>
-  <url><loc>https://echoroots.org/heritage.html</loc></url>
-  <url><loc>https://echoroots.org/enterprise.html</loc></url>
-  <url><loc>https://echoroots.org/get-involved.html</loc></url>
-  <url><loc>https://echoroots.org/terms.html</loc></url>
-  <url><loc>https://echoroots.org/privacy.html</loc></url>
+  <url><loc>https://echoroots.org/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/services.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/shop.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/proverbs.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/learn.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/heritage.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/about.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/support.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/contact.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/terms.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://echoroots.org/privacy.html</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>
