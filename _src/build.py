@@ -51,10 +51,10 @@ SERVICES = [
 PRODUCTS = [
     {'id': 'posters', 'name': 'Tsumo Proverb Poster Pack', 'price': 3, 'img': 'img/shop/posters.jpg', 'tag': 'EchoRoots original',
      'blurb': '14 beautifully designed A4 posters of Shona proverbs with English meanings. Print for classrooms, homes and churches.',
-     'pages': '16-page PDF', 'wa': WA_MAIN, 'msg': 'Hi EchoRoots, I want to buy the Tsumo Proverb Poster Pack ($3).'},
+     'pages': '16-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi EchoRoots, I want to buy the Tsumo Proverb Poster Pack ($3).'},
     {'id': 'tsumo-bank', 'name': 'Tsumo Bank: 603 Shona Proverbs', 'price': 2, 'img': 'img/shop/bank.jpg', 'tag': 'New · Students & teachers',
      'blurb': '603 Shona proverbs from A to Z in one handy book: perfect for Shona compositions, exam revision, lessons and speeches.',
-     'pages': '28-page PDF', 'wa': WA_MAIN, 'msg': 'Hi EchoRoots, I want to buy the Tsumo Bank: 603 Shona Proverbs book ($2).'},
+     'pages': '28-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi EchoRoots, I want to buy the Tsumo Bank: 603 Shona Proverbs book ($2).'},
     {'id': 'cook', 'name': 'Cook & Bake at Home', 'price': 1, 'img': 'img/shop/cook.jpg', 'tag': 'Bestseller',
      'blurb': '30 easy recipes for every Zimbabwean kitchen: everyday meals, baking with no oven, and how to sell your baking.',
      'pages': '38-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Cook & Bake at Home ebook'},
@@ -144,7 +144,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 {jsonld}
 </head>
 <body>
@@ -182,7 +182,7 @@ FOOT = """</main>
       <li><a href="shop.html">Shop</a></li><li><a href="skills.html">Skills &amp; how-tos</a></li><li><a href="proverbs.html">Proverb archive</a></li>
       <li><a href="learn.html">Learn</a></li><li><a href="heritage.html">Heritage</a></li><li><a href="support.html">Support our work</a></li></ul></div>
     <div><h3>Contact</h3><ul>
-      <li><a href="{wa_hello}">WhatsApp {wa_show}</a></li><li><a href="mailto:{email}">{email}</a></li>
+      <li><a href="{wa_hello}">WhatsApp {wa_show}</a></li><li><a href="{wa_buy}">Instant book orders: 0771 340 168</a></li><li><a href="mailto:{email}">{email}</a></li>
       <li>Kadoma, Zimbabwe</li><li><a href="contact.html">Contact &amp; get involved</a></li></ul></div>
   </div>
   <div class="wrap foot-base">
@@ -190,8 +190,13 @@ FOOT = """</main>
     <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
-<a class="wa-float" href="{wa_hello}" aria-label="Chat with EchoRoots on WhatsApp">{wa_icon_fill}<span>Chat with us</span></a>
-<script src="site.js?v=4" defer></script>
+<div class="wa-wrap"><div class="wa-menu" id="wa-menu" hidden>
+  <p class="wa-menu-h">How can we help?</p>
+  <a class="wa-opt" href="{wa_buy}"><strong>Buy a guide or book</strong><span>Automatic: pay by EcoCash or InnBucks and get your PDF in minutes, day or night.</span></a>
+  <a class="wa-opt" href="{wa_hello}"><strong>Talk to a person</strong><span>Quotes, websites, design, photography, training and questions.</span></a>
+</div>
+<button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu">{wa_icon_fill}<span>Chat with us</span></button></div>
+<script src="site.js?v=5" defer></script>
 </body>
 </html>
 """
@@ -214,7 +219,7 @@ def write(page, title, desc, body, jsonld=None):
     doc = HEAD.format(title=E(title), desc=E(desc), url=url, base=BASE, nav=nav_html(page),
                       jsonld=f'<script type="application/ld+json">{json.dumps(ld)}</script>') + body + FOOT.format(
         email=EMAIL, year=YEAR, wa_show=WA_MAIN_SHOW, wa_hello=wa(WA_MAIN, 'Hello EchoRoots, '),
-        wa_icon=icon('wa', 'ic', True), wa_icon_fill=icon('wa', 'ic', True))
+        wa_icon=icon('wa', 'ic', True), wa_icon_fill=icon('wa', 'ic', True), wa_buy=wa(WA_BOOKS, 'Hi, I want to see your ebooks'))
     open(os.path.join(OUT, page), 'w', encoding='utf-8').write(doc)
 
 
@@ -415,7 +420,7 @@ def shop():
   <div class="bundle"><div><p class="eyebrow">Best value</p><h2>All 4 home &amp; business guides for $6</h2><p>Cook &amp; Bake, Broiler Profits, Lunchbox Meals and Soap Money together, worth $8.</p></div>
   <a class="btn" href="{wa(WA_BOOKS, 'Hi, I want the bundle of all books')}">{icon('wa', 'ic', True)} Get the bundle</a></div>
   <div class="prods five">{cards}</div>
-  <div class="how"><h3>How buying works</h3><ol><li>Press <strong>Buy now</strong>. WhatsApp opens with your order ready.</li><li>Send the message and you get the payment details.</li><li>Pay, send your proof of payment, and receive your PDF.</li></ol></div>
+  <div class="how"><h3>How buying works</h3><ol><li>Press <strong>Buy now</strong>. WhatsApp opens with your order ready.</li><li>Send the message: our automatic assistant replies with the payment details, day or night.</li><li>Pay, send your payment screenshot, and your PDF arrives in minutes.</li></ol></div>
   {pay_box()}
 </div></section>
 '''
