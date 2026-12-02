@@ -308,3 +308,25 @@ a.ccard:hover{box-shadow:var(--shadow)}
 .bank-list{margin:0 0 .6rem;padding-left:2.6rem}
 .bank-list li{padding:.22rem 0;border-bottom:1px dashed #efe5d6;font-size:.97rem;break-inside:avoid}
 .bank-list li::marker{color:var(--copper);font-size:.8rem;font-weight:600}
+/* skills */
+.skill-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem}
+.sk-wrap{display:flex}.sk-wrap[hidden]{display:none}.sk-wrap .skill{width:100%}
+.skill{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--r);padding:1.5rem;text-decoration:none;color:var(--text);transition:transform .15s,box-shadow .15s}
+.skill:hover{transform:translateY(-4px);box-shadow:var(--shadow);color:var(--text)}
+.skill h3{font-size:1.2rem}
+.skill p:not(.skill-cat){color:var(--muted);font-size:.93rem;flex:1}
+.skill-cat{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--sage);margin-bottom:.5rem}
+.skill-meta{font-size:.82rem;color:var(--muted)}
+.sk-chips{justify-content:center;margin-bottom:1.6rem}
+.art-h1{font-size:clamp(2rem,4.4vw,3.1rem)!important;max-width:none!important}
+.art-meta{color:#c9b59d;font-size:.9rem;margin:0}
+.crumb{color:var(--gold);text-decoration:none}
+.article{font-size:1.08rem;line-height:1.75}
+.article h2{font-size:1.6rem;margin-top:2.2rem}
+.article ul,.article ol{padding-left:1.3rem}
+.article li{margin-bottom:.55rem}
+.article strong{color:var(--ink)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:2.4rem 0 0;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:600}
+.share a{display:inline-flex;align-items:center;gap:.35rem;text-decoration:none;background:var(--sand);padding:.45rem .9rem;border-radius:999px;font-size:.9rem;color:var(--ink)}
+.share a:hover{background:var(--ink);color:#fff}
+.more-h{margin-top:3rem}

@@ -28,6 +28,15 @@
     run();
   }
 
+  // skills filter
+  var sk = document.getElementById('sk');
+  if (sk) [].forEach.call(document.querySelectorAll('.sk-chips .chip'), function (ch) {
+    ch.addEventListener('click', function () {
+      document.querySelector('.sk-chips .chip.on').classList.remove('on'); ch.classList.add('on');
+      [].forEach.call(sk.children, function (c) { c.hidden = ch.dataset.f !== 'all' && c.dataset.cat !== ch.dataset.f; });
+    });
+  });
+
   // tsumo bank search
   var bq = document.getElementById('bq');
   if (bq) {
