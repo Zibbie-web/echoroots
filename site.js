@@ -28,6 +28,19 @@
     run();
   }
 
+  // tsumo bank search
+  var bq = document.getElementById('bq');
+  if (bq) {
+    var items = [].slice.call(document.querySelectorAll('.bank-list li')), secs = [].slice.call(document.querySelectorAll('.bank-l')), bc = document.getElementById('bcount');
+    var brun = function () {
+      var t = bq.value.trim().toLowerCase(), n = 0;
+      items.forEach(function (li) { var ok = !t || li.dataset.text.indexOf(t) > -1; li.hidden = !ok; if (ok) n++; });
+      secs.forEach(function (s) { s.hidden = !s.querySelector('li:not([hidden])'); });
+      bc.textContent = t ? n + (n === 1 ? ' match' : ' matches') : items.length + ' proverbs';
+    };
+    bq.addEventListener('input', brun); brun();
+  }
+
   // proverb of the week (changes every week)
   var box = document.getElementById('pv-week');
   if (box) {

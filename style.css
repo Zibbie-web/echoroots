@@ -292,3 +292,19 @@ a.ccard:hover{box-shadow:var(--shadow)}
 @media (max-width:600px){.wa-float span{display:none}.wa-float{padding:.85rem}}
 @media print{.site-header,.wa-float,.prefoot{display:none}}
 @media (min-width:1100px){.prods.five{grid-template-columns:repeat(5,1fr);gap:1.1rem}}
+/* tsumo bank */
+.small{font-size:.88rem;margin-top:.8rem}
+.bank-tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:center;margin-bottom:1rem}
+.bank-tools p{margin:0}
+.letters{position:sticky;top:70px;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem;padding:.7rem;background:rgba(243,235,221,.95);backdrop-filter:blur(6px);border-radius:12px;margin-bottom:1.6rem}
+.letters a{display:inline-grid;place-items:center;min-width:34px;height:34px;border-radius:8px;background:var(--paper);border:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink);font-size:.9rem}
+.letters a:hover{background:var(--ink);color:var(--gold)}
+.bank{columns:2;column-gap:2.4rem;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:2rem 2.2rem}
+@media (max-width:760px){.bank{columns:1;padding:1.4rem}.letters{top:70px}}
+.bank-l{break-inside:avoid-column;scroll-margin-top:140px}
+.bank-l[hidden]{display:none}
+.bank-letter{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--ink);color:var(--gold);font-size:1.3rem;margin:1rem 0 .6rem}
+.bank-l:first-child .bank-letter{margin-top:0}
+.bank-list{margin:0 0 .6rem;padding-left:2.6rem}
+.bank-list li{padding:.22rem 0;border-bottom:1px dashed #efe5d6;font-size:.97rem;break-inside:avoid}
+.bank-list li::marker{color:var(--copper);font-size:.8rem;font-weight:600}
