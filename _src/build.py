@@ -67,6 +67,9 @@ PRODUCTS = [
     {'id': 'soap', 'name': 'Soap Money', 'price': 3, 'img': 'img/shop/soap.jpg', 'tag': 'Business',
      'blurb': 'Make dishwashing liquid at home and sell it for profit: a clear 20-litre recipe, safety, costing and selling.',
      'pages': '15-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Soap Money ebook'},
+    {'id': 'drinks', 'name': 'Smoothies, Juices & Cappuccino', 'price': 2, 'img': 'img/shop/drinks.jpg', 'tag': 'New',
+     'blurb': '36 easy drinks: 14 smoothies, 12 fresh juices and 10 coffee drinks, café-style cappuccino with no machine, and how to sell by the cup.',
+     'pages': '34-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Smoothies, Juices & Cappuccino ebook'},
 ]
 
 SUPPORT_TIERS = [
