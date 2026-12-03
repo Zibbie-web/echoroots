@@ -241,7 +241,7 @@ def page_hero(kicker, title, lead, extra=''):
 def pay_box():
     return f'''<div class="pay">
   <div><h3>{icon('bolt')} In Zimbabwe</h3><p>Pay with <strong>EcoCash</strong> or <strong>InnBucks</strong>. You get the payment details on WhatsApp, send your proof of payment, and receive your order.</p></div>
-  <div><h3>{icon('globe')} Outside Zimbabwe</h3><p>Diaspora and international customers can pay through a money-transfer service such as <strong>WorldRemit</strong> or <strong>Mukuru</strong>. Message us on WhatsApp and we will send the details.</p></div>
+  <div><h3>{icon('globe')} Outside Zimbabwe</h3><p>Send with <strong>Mukuru</strong> to <strong>Cuthbert Chimanga, +263 77 320 5748</strong> (the same number as our EcoCash). Then send a photo of your Mukuru receipt on WhatsApp and we deliver your order. Using WorldRemit or another service? Message us for details.</p></div>
   <div><h3>{icon('shield')} Simple &amp; safe</h3><p>Talk to a real person before you pay. Digital products are delivered straight to your WhatsApp or email.</p></div>
 </div>'''
 
@@ -313,7 +313,7 @@ def home():
       <h1>Rooted in heritage.<br><em>Built for the world.</em></h1>
       <p class="lead light">EchoRoots carries Zimbabwean wisdom into the digital age. We publish proverbs, stories and practical guides, and we build websites, brands and skills for people and businesses at home and in the diaspora.</p>
       <div class="actions"><a class="btn" href="services.html">Hire our studio</a><a class="btn ghost light" href="shop.html">Browse the shop</a></div>
-      <ul class="hero-points"><li>{icon('check')} No monthly hosting fees on our websites</li><li>{icon('check')} Pay by EcoCash, InnBucks or from abroad</li><li>{icon('check')} Reply on WhatsApp, usually the same day</li></ul>
+      <ul class="hero-points"><li>{icon('check')} No monthly hosting fees on our websites</li><li>{icon('check')} Pay by EcoCash, InnBucks or Mukuru from abroad</li><li>{icon('check')} Reply on WhatsApp, usually the same day</li></ul>
     </div>
     <div class="hero-art"><img src="img/logo-full.png" alt="EchoRoots emblem: roots growing from an open book into a spear carrying two USB drives" width="512" height="512"></div>
   </div>
