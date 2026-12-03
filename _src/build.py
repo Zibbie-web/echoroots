@@ -420,7 +420,7 @@ def shop():
     cards = ''.join(product_card(p) for p in PRODUCTS)
     body = page_hero('The EchoRoots shop', 'Practical guides &amp; heritage packs', 'Download, print and use today. Every guide is written for real Zimbabwean homes and budgets, and delivered straight to your WhatsApp.') + f'''
 <section class="sec"><div class="wrap">
-  <div class="bundle"><div><p class="eyebrow">Best value</p><h2>All 4 home &amp; business guides for $6</h2><p>Cook &amp; Bake, Broiler Profits, Lunchbox Meals and Soap Money together, worth $8.</p></div>
+  <div class="bundle"><div><p class="eyebrow">Best value</p><h2>All 5 home &amp; business guides for $7</h2><p>Cook &amp; Bake, Broiler Profits, Lunchbox Meals, Soap Money and Smoothies, Juices &amp; Cappuccino together, worth $10.</p></div>
   <a class="btn" href="{wa(WA_BOOKS, 'Hi, I want the bundle of all books')}">{icon('wa', 'ic', True)} Get the bundle</a></div>
   <div class="prods five">{cards}</div>
   <div class="how"><h3>How buying works</h3><ol><li>Press <strong>Buy now</strong>. WhatsApp opens with your order ready.</li><li>Send the message: our automatic assistant replies with the payment details, day or night.</li><li>Pay, send your payment screenshot, and your PDF arrives in minutes.</li></ol></div>
