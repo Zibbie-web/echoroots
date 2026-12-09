@@ -78,3 +78,5 @@
     window.open('https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(msg), '_blank');
   });
 })();
+// shop category filter
+(function(){var g=document.getElementById('shopgrid');if(!g)return;[].forEach.call(document.querySelectorAll('.sh-chips .chip'),function(ch){ch.addEventListener('click',function(){document.querySelector('.sh-chips .chip.on').classList.remove('on');ch.classList.add('on');[].forEach.call(g.children,function(c){c.hidden=ch.dataset.f!=='all'&&c.dataset.cat!==ch.dataset.f;});});});})();
