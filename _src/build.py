@@ -63,22 +63,100 @@ PRODUCTS = [
      'pages': '23-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Broiler Profits poultry ebook'},
     {'id': 'lunchbox', 'name': 'Lunchbox Meals', 'price': 1, 'img': 'img/shop/lunchbox.jpg', 'tag': 'Family',
      'blurb': '30 cheap, healthy lunchbox recipes and snacks, a 4-week lunch plan and shopping lists.',
-     'pages': '22-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Lunchbox Meals ebook'},
-    {'id': 'soap', 'name': 'Soap Money', 'price': 3, 'img': 'img/shop/soap.jpg', 'tag': 'Business',
+     'pages': '27-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Lunchbox Meals ebook'},
+    {'id': 'soap', 'name': 'Making Money with Liquid Soap', 'price': 3, 'img': 'img/shop/soap.jpg', 'tag': 'Business',
      'blurb': 'Make dishwashing liquid at home and sell it for profit: a clear 20-litre recipe, safety, costing and selling.',
-     'pages': '15-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Soap Money ebook'},
+     'pages': '15-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Making Money with Liquid Soap ebook'},
     {'id': 'cakes', 'name': 'Cakes for Every Occasion', 'price': 2, 'img': 'img/shop/cakes.jpg', 'tag': 'New · Christmas',
      'blurb': '8 reliable cakes (with or without an oven), 4 icings, 7 easy designs that sell, Christmas fruit cake, costing and taking orders.',
      'pages': '24-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Cakes for Every Occasion ebook'},
-    {'id': 'mushroom', 'name': 'Mushroom Money', 'price': 3, 'img': 'img/shop/mushroom.jpg', 'tag': 'New · Farm guide',
+    {'id': 'mushroom', 'name': 'Making Money with Mushrooms', 'price': 3, 'img': 'img/shop/mushroom.jpg', 'tag': 'New · Farm guide',
      'blurb': 'Grow and sell oyster mushrooms from a small room or backyard: growing house, straw prep, fruiting, fixing mould, costing and where to sell.',
-     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Mushroom Money ebook'},
-    {'id': 'rabbit', 'name': 'Rabbit Business', 'price': 3, 'img': 'img/shop/rabbit.jpg', 'tag': 'New · Farm guide',
+     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Making Money with Mushrooms ebook'},
+    {'id': 'rabbit', 'name': 'Make Money with the Rabbit Business', 'price': 3, 'img': 'img/shop/rabbit.jpg', 'tag': 'New · Farm guide',
      'blurb': 'Breed, grow and sell rabbits for meat: breeds, cages and a cool shed, feeding, kits, health, a budget for 10 does and selling.',
-     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Rabbit Business ebook'},
+     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with the Rabbit Business ebook'},
     {'id': 'drinks', 'name': 'Smoothies, Juices & Cappuccino', 'price': 2, 'img': 'img/shop/drinks.jpg', 'tag': 'New',
      'blurb': '36 easy drinks: 14 smoothies, 12 fresh juices and 10 coffee drinks, café-style cappuccino with no machine, and how to sell by the cup.',
-     'pages': '34-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Smoothies, Juices & Cappuccino ebook'},
+     'pages': '34-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Smoothies, Juices & Cappuccino ebook'},    {'id': 'detergent', 'name': 'Make Money with Dish Washing Detergent', 'price': 3, 'img': 'img/shop/detergent.jpg', 'tag': 'New · Business',
+     'blurb': 'Make and sell dishwashing liquid, hand wash, foam bath, car wash and pine gel: safe 20-litre recipes, fixing batches, costing and selling to shops.',
+     'pages': '28-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Dish Washing Detergent ebook'},
+    {'id': 'eggs', 'name': 'Make Money in the Egg Layers Business', 'price': 3, 'img': 'img/shop/eggs.jpg', 'tag': 'New · Farm guide',
+     'blurb': 'Keep laying hens and sell fresh eggs daily: housing, feed, light, vaccination, grading, budgets for 100 and 300 hens, and selling off-layers.',
+     'pages': '30-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money in the Egg Layers Business ebook'},
+    {'id': 'freezits', 'name': 'Make Money with Freezits', 'price': 2, 'img': 'img/shop/freezits.jpg', 'tag': 'New · Summer',
+     'blurb': '14 freezit and ice-lolly recipes (juice, real fruit, creamy), hygiene, freezer and power-cut planning, costing per 100 and where to sell.',
+     'pages': '28-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Freezits ebook'},
+    {'id': 'garden', 'name': 'Making Money with Market Gardening', 'price': 3, 'img': 'img/shop/garden.jpg', 'tag': 'New · Farm guide',
+     'blurb': 'Grow and sell tomatoes, onions, covo and rape: seedlings, transplanting, fertiliser, pests and safe spraying, budgets, markets and staggered planting.',
+     'pages': '29-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Making Money with Market Gardening ebook'},
+    {'id': 'cakedeco', 'name': 'Cake Decorating Pro', 'price': 4, 'img': 'img/shop/cakedeco.jpg', 'tag': 'New · Level 2',
+     'blurb': 'Decorate cakes that sell for more: sharp edges, heat-proof buttercream, piped roses and wreaths, fondant and bows, drip, number, bento and tiered wedding cakes, pricing and photographing.',
+     'pages': '24-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Cake Decorating Pro ebook'},
+    {'id': 'peanut', 'name': 'Make Money with Peanut Butter', 'price': 3, 'img': 'img/shop/peanut.jpg', 'tag': 'New · Kitchen money',
+     'blurb': 'Turn groundnuts into jars that sell every week: safe sorting, roasting and grinding, 6 recipes including cooking dovi, labels, costing and where to sell.',
+     'pages': '24-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Peanut Butter ebook'},
+    {'id': 'maputi', 'name': 'Make Money with Maputi & Popcorn', 'price': 2, 'img': 'img/shop/maputi.jpg', 'tag': 'New · Kitchen money',
+     'blurb': 'Cheap snacks that sell every day: maputi in a pot or by machine, popcorn with sweet, caramel, cheese and chilli flavours, crunchy packing, costing and where to sell.',
+     'pages': '25-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Maputi & Popcorn ebook'},
+    {'id': 'bread', 'name': 'Make Money with Bread & Buns', 'price': 3, 'img': 'img/shop/bread.jpg', 'tag': 'New · Kitchen money',
+     'blurb': 'Bake soft loaves and buns for tuckshops, schools and your street: with or without an oven, 8 recipes, packing, costing loaves vs buns and daily delivery.',
+     'pages': '25-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Bread & Buns ebook'},
+    {'id': 'driedveg', 'name': 'Make Money with Dried Vegetables', 'price': 2, 'img': 'img/shop/driedveg.jpg', 'tag': 'New · Kitchen money',
+     'blurb': 'Turn cheap rainy-season vegetables into mufushwa and dried tomatoes that sell all year: blanching, sun racks and a solar dryer, packing, costing and selling.',
+     'pages': '26-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Dried Vegetables ebook'},
+    {'id': 'herbal', 'name': 'Herbal Remedies ZW', 'price': 2, 'img': 'img/shop/herbal.jpg', 'tag': 'New · Herbal Level 1',
+     'blurb': 'Kitchen herbs and home remedies for everyday wellness: ginger, garlic, lemon and honey, golden milk, zumbani, moringa, guava, aloe, with safe amounts and danger signs.',
+     'pages': '26-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Herbal Remedies ZW ebook'},
+    {'id': 'baobab', 'name': 'Baobab & Wild Superfoods ZW', 'price': 3, 'img': 'img/shop/baobab.jpg', 'tag': 'New · Herbal Level 2',
+     'blurb': 'Mawuyu powder, drinks, porridge and seeds, plus mazhanje, mutamba, masawu, marula and roselle: recipes, jams, a harvest calendar and a family superfood menu.',
+     'pages': '23-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Baobab & Wild Superfoods ZW ebook'},
+    {'id': 'herbbiz', 'name': 'Make Money with Herbal Teas & Powders', 'price': 5, 'img': 'img/shop/herbbiz.jpg', 'tag': 'New · Herbal Level 3',
+     'blurb': 'Start a herbal tea and powder business: sourcing, drying, milling, blending, packing, honest legal labels, costing, pricing and selling to markets, shops and online.',
+     'pages': '23-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Make Money with Herbal Teas & Powders ebook'},
+    {'id': 'salads', 'name': 'Fresh Salads for Every Braai', 'price': 1, 'img': 'img/shop/salads.jpg', 'tag': 'New · Braai Level 1',
+     'blurb': 'Coleslaw, chakalaka, potato, pasta, three-bean, beetroot and fruit salads, 4 cheap homemade dressings and how much to make for 10, 20 or 50 guests.',
+     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Fresh Salads for Every Braai ebook'},
+    {'id': 'marinade', 'name': 'The Marinating Guide', 'price': 2, 'img': 'img/shop/marinade.jpg', 'tag': 'New · Braai Level 2',
+     'blurb': 'How marinades work, exact times for every meat, peri-peri chicken, steak, sticky ribs, lamb, goat and bream, plus 3 dry rubs you can sell.',
+     'pages': '19-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the The Marinating Guide ebook'},
+    {'id': 'braai', 'name': 'Braai Like a Pro & Make Money', 'price': 4, 'img': 'img/shop/braai.jpg', 'tag': 'New · Braai Level 3',
+     'blurb': 'Master the fire, cuts and doneness temperatures, then earn from braai packs, a braai stand and event catering, with real costings and a 30-day plan.',
+     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Braai Like a Pro & Make Money ebook'},
+    {'id': 'claude', 'name': 'Master Claude Like a Pro', 'price': 4, 'img': 'img/shop/claude.jpg', 'tag': 'New · AI Skills Level 2',
+     'blurb': 'Get real work done with AI: the prompt formula, 10 prompt patterns, projects, files, artifacts, research, skills, saving usage and a 30-day plan. Independent guide.',
+     'pages': '28-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Master Claude Like a Pro ebook'},
+    {'id': 'airev', 'name': 'AI Revolution', 'price': 2, 'img': 'img/shop/airev.jpg', 'tag': 'New · AI Skills Level 1',
+     'blurb': 'AI for everyday life and work: the free AI apps, how to ask well, 50 prompts for home, school, farm and business, and how to spot AI scams.',
+     'pages': '18-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the AI Revolution ebook'},
+    {'id': 'aibiz', 'name': 'Build an AI-Powered Side Business', 'price': 5, 'img': 'img/shop/aibiz.jpg', 'tag': 'New · AI Skills Level 3',
+     'blurb': '12 AI-powered services to sell in Zimbabwe, step-by-step workflows and prompts, pricing packages, finding clients and a 30-day launch plan.',
+     'pages': '20-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Build an AI-Powered Side Business ebook'},
+    {'id': 'poultrypro', 'name': 'Poultry Business Pro', 'price': 5, 'img': 'img/shop/poultrypro.jpg', 'tag': 'New · Farm Level 3',
+     'blurb': 'Scale from 100 birds to 500–1,000 per batch: housing, biosecurity, the numbers that matter, a full 500-bird costing, buyers, loans and records.',
+     'pages': '19-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Poultry Business Pro ebook'},
+    {'id': 'festive', 'name': 'Festive Baking', 'price': 2, 'img': 'img/shop/festive.jpg', 'tag': 'New · Christmas',
+     'blurb': 'A boiled fruit cake that never fails, ginger stars, shortbread, festive cupcakes, simple decorating, gift boxes and a Christmas order calendar.',
+     'pages': '16-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Festive Baking ebook'},
+    {'id': 'goats', 'name': 'Goat Farming for Profit', 'price': 3, 'img': 'img/shop/goats.jpg', 'tag': 'New · Farm guide',
+     'blurb': 'Breeds for Zimbabwe, buying a healthy herd, raised housing, dry-season feeding, breeding and kidding, a health calendar and a 10-doe costing.',
+     'pages': '21-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Goat Farming for Profit ebook'},
+    {'id': 'pigs', 'name': 'Pig Farming for Profit', 'price': 3, 'img': 'img/shop/pigs.jpg', 'tag': 'New · Farm guide',
+     'blurb': 'Start with 2 sows: pens, feeding each pig, breeding and farrowing, strong piglets, African swine fever protection and a full costing.',
+     'pages': '19-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Pig Farming for Profit ebook'},
+    {'id': 'solar', 'name': 'Solar & Backup Power at Home', 'price': 3, 'img': 'img/shop/solar.jpg', 'tag': 'New · Beat load-shedding',
+     'blurb': 'Work out your power needs, panels, inverters and batteries in plain language, 3 ready-made system sizes with budgets, avoiding fakes and safe installation.',
+     'pages': '17-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Solar & Backup Power at Home ebook'},
+]
+
+# EchoRoots Reading Club levels (same as the WhatsApp bot's CLUB_TIERS). Each level includes the ones below.
+CLUB = [
+    ('bronze', 'Bronze', 3, ['cook', 'lunchbox', 'tsumo-bank', 'drinks', 'cakes', 'freezits', 'maputi', 'driedveg', 'salads', 'marinade', 'festive'],
+     'Everyday kitchen money and family favourites.'),
+    ('gold', 'Gold', 6, ['poultry', 'soap', 'mushroom', 'rabbit', 'detergent', 'eggs', 'garden', 'peanut', 'bread', 'herbal', 'baobab', 'airev', 'goats', 'pigs', 'solar'],
+     'Adds our money-making farm, home business, herbal and AI guides.'),
+    ('diamond', 'Diamond', 10, ['posters', 'cakedeco', 'herbbiz', 'claude', 'braai', 'aibiz', 'poultrypro'],
+     'Adds every advanced Level 2 and 3 guide, plus every new book we publish.'),
 ]
 
 SUPPORT_TIERS = [
@@ -87,7 +165,34 @@ SUPPORT_TIERS = [
     ('Baobab', 50, 'Sponsors a free digital-skills workshop for young people.'),
 ]
 
-NAV = [('index.html', 'Home'), ('services.html', 'Services'), ('shop.html', 'Shop'), ('skills.html', 'Skills'),
+
+CATS = ['Kitchen Money', 'Farm Money', 'Health & Herbal', 'Home Business', 'Home & Energy', 'Heritage & Learning', 'Digital Skills']
+LEVELS = ['Starter', 'Intermediate', 'Advanced']
+PMETA = {
+    'cook': ('Kitchen Money', 'Starter'), 'cakes': ('Kitchen Money', 'Starter'), 'cakedeco': ('Kitchen Money', 'Intermediate'), 'lunchbox': ('Kitchen Money', 'Starter'),
+    'drinks': ('Kitchen Money', 'Starter'), 'freezits': ('Kitchen Money', 'Starter'), 'maputi': ('Kitchen Money', 'Starter'),
+    'driedveg': ('Kitchen Money', 'Starter'), 'peanut': ('Kitchen Money', 'Intermediate'), 'bread': ('Kitchen Money', 'Intermediate'),
+    'garden': ('Farm Money', 'Starter'), 'mushroom': ('Farm Money', 'Starter'), 'rabbit': ('Farm Money', 'Starter'),
+    'poultry': ('Farm Money', 'Intermediate'), 'eggs': ('Farm Money', 'Intermediate'),
+    'soap': ('Home Business', 'Starter'), 'detergent': ('Home Business', 'Intermediate'),
+    'salads': ('Kitchen Money', 'Starter'), 'marinade': ('Kitchen Money', 'Intermediate'), 'braai': ('Kitchen Money', 'Advanced'),
+    'claude': ('Digital Skills', 'Intermediate'), 'airev': ('Digital Skills', 'Starter'), 'aibiz': ('Digital Skills', 'Advanced'),
+    'herbal': ('Health & Herbal', 'Starter'), 'baobab': ('Health & Herbal', 'Intermediate'), 'herbbiz': ('Health & Herbal', 'Advanced'),
+    'posters': ('Heritage & Learning', 'Starter'), 'tsumo-bank': ('Heritage & Learning', 'Starter'),
+    'poultrypro': ('Farm Money', 'Advanced'), 'festive': ('Kitchen Money', 'Starter'), 'goats': ('Farm Money', 'Starter'),
+    'pigs': ('Farm Money', 'Starter'), 'solar': ('Home & Energy', 'Starter'),
+}
+COMING = [
+    ('Kitchen Money', 'Advanced', 'Home Bakery Business Masterclass', 7, 'From kitchen to registered bakery: 100 orders a week, staff, branding, shops and school contracts.'),
+    ('Home Business', 'Advanced', 'Cleaning Products Factory', 7, 'Bulk production, standards, labels and barcodes, supplying supermarkets and building a brand.'),
+    ('Heritage & Learning', 'Intermediate', 'Shona Composition Masterclass', 3, 'Plan, write and polish top-mark Shona compositions with model essays and marking guides.'),
+    ('Digital Skills', 'Starter', 'Earn Online from Zimbabwe', 3, 'Real ways to earn in US dollars online, getting paid safely and avoiding scams.'),
+    ('Digital Skills', 'Intermediate', 'Canva Design for Money', 4, 'Design flyers, logos and posts on your phone and sell design services to local businesses.'),
+    ('Digital Skills', 'Advanced', 'Facebook & WhatsApp Ads That Sell', 7, 'Run ads from $1 a day, build an automatic WhatsApp sales funnel and track every dollar.'),
+]
+
+PORTF = '<p><a class="link" href="https://chimangaphoto.my.canva.site" target="_blank" rel="noopener">See our photographer’s portfolio →</a></p>'
+NAV = [('index.html', 'Home'), ('services.html', 'Services'), ('shop.html', 'Shop'), ('club.html', 'Reading Club'), ('skills.html', 'Skills'),
        ('proverbs.html', 'Proverbs'), ('heritage.html', 'Heritage'), ('about.html', 'About')]
 
 PROVERBS = [
@@ -156,7 +261,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 {jsonld}
 </head>
 <body>
@@ -208,7 +313,7 @@ FOOT = """</main>
   <a class="wa-opt" href="{wa_hello}"><strong>Talk to a person</strong><span>Quotes, websites, design, photography, training and questions.</span></a>
 </div>
 <button class="wa-float" type="button" aria-expanded="false" aria-controls="wa-menu">{wa_icon_fill}<span>Chat with us</span></button></div>
-<script src="site.js?v=5" defer></script>
+<script src="site.js?v=6" defer></script>
 </body>
 </html>
 """
@@ -253,9 +358,10 @@ def pay_box():
 
 
 def product_card(p, small=False):
-    return f'''<article class="prod" id="{p['id']}">
+    cat, lvl = PMETA.get(p['id'], ('', ''))
+    return f'''<article class="prod" id="{p['id']}" data-cat="{E(cat)}">
   <a class="prod-img" href="{wa(p['wa'], p['msg'])}"><img src="{p['img']}" alt="{E(p['name'])} cover" loading="lazy" width="350" height="496"></a>
-  <div class="prod-body"><p class="prod-tag">{p['tag']}</p><h3>{E(p['name'])}</h3>
+  <div class="prod-body"><p class="prod-tag">{p['tag']}</p>{f'<span class="lvl lvl-{lvl.lower()}">{lvl}</span>' if lvl else ''}<h3>{E(p['name'])}</h3>
   {'' if small else f"<p>{E(p['blurb'])}</p>"}
   <p class="prod-meta">{p['pages']} · instant delivery</p>
   <div class="prod-buy"><span class="price">${p['price']}</span><a class="btn sm" href="{wa(p['wa'], p['msg'])}">{icon('wa', 'ic', True)} Buy now</a></div></div>
@@ -309,7 +415,7 @@ def skills_pages():
 def home():
     svc = ''.join(f'''<a class="svc" href="services.html#{s['id']}"><span class="svc-ic">{icon(s['icon'])}</span><h3>{s['name']}</h3>
 <p>{s['blurb']}</p><span class="from">From <strong>${min(p[1] for p in s['packages'])}</strong></span></a>''' for s in SERVICES)
-    prods = ''.join(product_card(p, small=True) for p in PRODUCTS[:4])
+    prods = ''.join(product_card(p, small=True) for k in ['cook', 'cakes', 'cakedeco', 'poultry'] for p in PRODUCTS if p['id'] == k)
     pv = PROVERBS[0]
     body = f'''
 <section class="hero"><div class="rings" aria-hidden="true"></div>
@@ -389,7 +495,7 @@ def services():
 <p class="pkg-price"><span>from</span> ${p}</p><p>{E(d)}</p>
 <a class="btn {'sm' if i == 1 else 'sm outline'}" href="{wa(WA_MAIN, f'Hi EchoRoots, I am interested in: {s["name"]} - {n} (from ${p}).')}">Book this</a></div>'''
                      for i, (n, p, d) in enumerate(s['packages']))
-        blocks.append(f'''<section class="svc-block" id="{s['id']}"><div class="svc-intro"><span class="svc-ic">{icon(s['icon'])}</span><div><h2>{s['name']}</h2><p>{s['blurb']}</p></div></div>
+        blocks.append(f'''<section class="svc-block" id="{s['id']}"><div class="svc-intro"><span class="svc-ic">{icon(s['icon'])}</span><div><h2>{s['name']}</h2><p>{s['blurb']}</p>{PORTF if s['id']=='photo-video' else ''}</div></div>
 <div class="pkgs">{pk}</div></section>''')
     steps = [('Tell us what you need', 'Send a WhatsApp message or email with your idea, budget and deadline.'),
              ('Get a clear quote', 'We reply with a fixed price, what is included and a delivery date.'),
@@ -425,13 +531,37 @@ def services():
           'Affordable website design, logo and graphic design, photography, video and digital skills training from EchoRoots in Zimbabwe. Clear packages from $10.', body, ld)
 
 
+def ladder():
+    cols = []
+    for c in CATS:
+        rows = []
+        for lv in LEVELS:
+            have = [p for p in PRODUCTS if PMETA.get(p['id']) == (c, lv)]
+            soon = [x for x in COMING if x[0] == c and x[1] == lv]
+            items = ''.join(f'<li><a href="#{p["id"]}">{E(p["name"])}</a> <span class="lp-price">${p["price"]}</span></li>' for p in have)
+            items += ''.join(f'<li class="soon"><a href="{wa(WA_BOOKS, "Hi, please RESERVE " + x[2] + " for me when it is ready")}" title="{E(x[4])}">{E(x[2])}</a> <span class="lp-price">${x[3]}</span> <span class="lp-soon">Coming soon · reserve</span></li>' for x in soon)
+            if items:
+                rows.append(f'<div class="lp-step"><span class="lvl lvl-{lv.lower()}">{lv}</span><ul>{items}</ul></div>')
+        cols.append(f'<div class="lp-col"><h3>{E(c)}</h3>{"".join(rows)}</div>')
+    return f'''<div class="paths" id="paths"><p class="eyebrow">Learning paths</p><h2>Start where you are. Grow step by step.</h2>
+<p class="muted">Every topic now has levels. Begin with a <strong>Starter</strong> guide, move up to <strong>Intermediate</strong> once you are selling, and use <strong>Advanced</strong> to grow into a real business. Books marked “coming soon” can be reserved on WhatsApp: you will be the first to get them.</p>
+<div class="lp-grid">{"".join(cols)}</div></div>'''
+
+
 def shop():
     cards = ''.join(product_card(p) for p in PRODUCTS)
+    chips = '<div class="chips sh-chips"><button class="chip on" data-f="all">All guides</button>' + ''.join(f'<button class="chip" data-f="{E(c)}">{E(c)}</button>' for c in CATS if any(PMETA.get(p['id'], ('',))[0] == c for p in PRODUCTS)) + '</div>'
     body = page_hero('The EchoRoots shop', 'Practical guides &amp; heritage packs', 'Download, print and use today. Every guide is written for real Zimbabwean homes and budgets, and delivered straight to your WhatsApp.') + f'''
 <section class="sec"><div class="wrap">
-  <div class="bundle"><div><p class="eyebrow">Best value</p><h2>All 5 home &amp; business guides for $7</h2><p>Cook &amp; Bake, Broiler Profits, Lunchbox Meals, Soap Money and Smoothies, Juices &amp; Cappuccino together, worth $10.</p></div>
+  <div class="bundle club"><div><p class="eyebrow">New &middot; EchoRoots Reading Club</p><h2>Read more, pay less: from $3 a month</h2><p><strong>Bronze</strong> $3 ({club_n(0)} books) &middot; <strong>Gold</strong> $6 ({club_n(1)} books, most popular) &middot; <strong>Diamond</strong> $10 (all {len(PRODUCTS)} books plus every new one). Each level includes the one below, and upgrading costs only the difference.</p></div>
+  <a class="btn" href="club.html">See the levels</a></div>
+  <div class="bundle"><div><p class="eyebrow">Best value</p><h2>All 5 home &amp; business guides for $7</h2><p>Cook &amp; Bake, Broiler Profits, Lunchbox Meals, Making Money with Liquid Soap and Smoothies, Juices &amp; Cappuccino together, worth $10.</p></div>
   <a class="btn" href="{wa(WA_BOOKS, 'Hi, I want the bundle of all books')}">{icon('wa', 'ic', True)} Get the bundle</a></div>
-  <div class="prods five">{cards}</div>
+  <div class="bundle club" style="background:#7a1f45"><div><p class="eyebrow" style="color:#f2b134">Free &middot; EchoRoots Cake Doctor</p><h2>Why did my cake fail?</h2><p>Our free guide to 19 common cake problems, why they happen and how to fix them, plus what to do in a power cut and how altitude affects your baking. Sent free to your WhatsApp.</p></div>
+  <a class="btn" href="{wa(WA_BOOKS, 'CAKE TIPS')}">{icon('wa', 'ic', True)} Get it free</a></div>
+  {ladder()}
+  {chips}
+  <div class="prods five" id="shopgrid">{cards}</div>
   <div class="how"><h3>How buying works</h3><ol><li>Press <strong>Buy now</strong>. WhatsApp opens with your order ready.</li><li>Send the message: our automatic assistant replies with the payment details, day or night.</li><li>Pay, send your payment screenshot, and your PDF arrives in minutes.</li></ol></div>
   {pay_box()}
 </div></section>
@@ -440,7 +570,61 @@ def shop():
                    "brand": {"@type": "Brand", "name": "EchoRoots"},
                    "offers": {"@type": "Offer", "price": p['price'], "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": BASE + 'shop.html#' + p['id']}} for p in PRODUCTS]
     write('shop.html', 'Shop — Practical Guides & Proverb Posters | EchoRoots',
-          'Buy practical PDF guides: Cook & Bake at Home, Broiler Profits, Lunchbox Meals, Soap Money, and the Tsumo Shona Proverb Poster Pack. From $1, delivered on WhatsApp.', body, ld)
+          f'{len(PRODUCTS)} practical PDF guides for Zimbabwe, from Starter to Advanced: baking, cakes, peanut butter, broilers, egg layers, gardening, soap and Shona proverbs. From $1, delivered on WhatsApp.', body, ld)
+
+
+def club_books(i):
+    ids = [x for t in CLUB[:i + 1] for x in t[3]]
+    return [p for p in PRODUCTS if p['id'] in ids]
+
+
+def club_n(i):
+    return len(club_books(i))
+
+
+def club():
+    byid = {p['id']: p for p in PRODUCTS}
+    medals = ['🥉', '🥇', '💎']
+    cards = []
+    for i, (key, name, price, ids, line) in enumerate(CLUB):
+        books = club_books(i)
+        worth = sum(p['price'] for p in books)
+        adds = ''.join(f'<li>{E(byid[x]["name"])}</li>' for x in ids if x in byid)
+        extra = f'<p class="tier-inc">Everything in {CLUB[i - 1][1]}, plus:</p>' if i else ''
+        top = ' <strong>+ every new book</strong>' if i == len(CLUB) - 1 else ''
+        pop = '<span class="tier-pop">Most popular</span>' if key == 'gold' else ''
+        cards.append(f'''<div class="tier tier-{key}">{pop}<p class="tier-name">{medals[i]} {name}</p>
+<p class="tier-price"><b>${price}</b> / 30 days</p>
+<p class="tier-books">{len(books)} ebooks, worth ${worth}{top}</p>
+<p class="muted">{E(line)}</p>{extra}<ul class="tier-list">{adds}</ul>
+<a class="btn{'' if key == 'gold' else ' outline'}" href="{wa(WA_BOOKS, 'join ' + key)}">{icon('wa', 'ic', True)} Join {name}</a></div>''')
+    rows = ''.join(f'<tr><td>{E(p["name"])}</td>' + ''.join(f'<td>{"✓" if p in club_books(j) else "—"}</td>' for j in range(len(CLUB))) + '</tr>' for p in PRODUCTS)
+    css = '''<style>.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin:10px 0 30px}
+.tier{position:relative;border-radius:18px;padding:22px;background:#fffaf0;border:2px solid #e8dcc0;display:flex;flex-direction:column;justify-content:flex-start!important;align-content:flex-start;gap:8px}.tier>*{flex:0 0 auto}.tier .tier-list{flex:1 1 auto}
+.tier-bronze{border-color:#b07a45}.tier-gold{border-color:#d6a21e;box-shadow:0 10px 30px rgba(214,162,30,.25)}.tier-diamond{border-color:#1d3f8f;background:linear-gradient(160deg,#0f1f47,#1d3f8f);color:#fff}
+.tier-diamond,.tier-diamond p,.tier-diamond li,.tier-diamond b,.tier-diamond .tier-name,.tier-diamond .tier-books{color:#fff!important}.tier-diamond .muted,.tier-diamond .tier-inc{color:#dfe6ff!important}.tier p{margin:0}.tier-name{font-size:1.35rem;font-weight:800;margin:0}.tier-price b{font-size:2.2rem}.tier-price{margin:0}
+.tier-books{font-weight:700;margin:0}.tier-inc{font-weight:700;margin:6px 0 0}.tier-list{margin:0 0 12px 18px;padding:0;font-size:.92rem;flex:1}
+.tier-pop{position:absolute;top:-12px;right:16px;background:#d6a21e;color:#1a1306;font-weight:800;font-size:.78rem;padding:4px 10px;border-radius:999px}
+.tier .btn{align-self:flex-start}.tier-diamond .btn.outline{color:#fff;border-color:#f2b134}
+.ctable{width:100%;border-collapse:collapse;font-size:.9rem}.ctable th,.ctable td{padding:6px 8px;border-bottom:1px solid #eadfca;text-align:center}.ctable td:first-child,.ctable th:first-child{text-align:left}
+.ctable-wrap{overflow-x:auto;max-height:520px;overflow-y:auto;border:1px solid #eadfca;border-radius:12px}</style>'''
+    body = css + page_hero('EchoRoots Reading Club', 'Read more. Pay less. Grow faster.', f'One monthly membership, three levels. Every step up unlocks more books, never just a higher price. Upgrade any time and pay only the difference.') + f'''
+<section class="sec"><div class="wrap">
+  <div class="tiers">{"".join(cards)}</div>
+  <div class="how"><h3>How the Reading Club works</h3><ol>
+    <li>Press <strong>Join</strong> on the level you want. WhatsApp opens with your choice ready: just send it.</li>
+    <li>Our assistant replies with the payment details. Pay with EcoCash or InnBucks and send your payment screenshot.</li>
+    <li>Your membership starts straight away. Reply with a book number to get any book in your level, as many as you like, for 30 days.</li>
+    <li>We remind you before it ends. No automatic charges. Renew, upgrade or stop: your choice.</li></ol>
+    <p class="muted">Upgrading? You only pay the difference (Bronze to Gold $3, Gold to Diamond $4) and keep the same end date. Already a member? Message <strong>BOOKS</strong> to see your list.</p></div>
+  <h2 style="margin-top:30px">Which books are in each level?</h2>
+  <div class="ctable-wrap"><table class="ctable"><thead><tr><th>Book</th>{"".join(f"<th>{t[1]}</th>" for t in CLUB)}</tr></thead><tbody>{rows}</tbody></table></div>
+  <p class="muted" style="margin-top:14px">Prefer just one book? Every guide can still be bought on its own in the <a class="link" href="shop.html">shop</a>.</p>
+  {pay_box()}
+</div></section>
+'''
+    write('club.html', 'EchoRoots Reading Club — Bronze, Gold & Diamond Ebook Membership',
+          f'Join the EchoRoots Reading Club: Bronze $3, Gold $6 or Diamond $10 a month for up to all {len(PRODUCTS)} practical Zimbabwean ebooks, delivered on WhatsApp.', body)
 
 
 def support():
@@ -625,11 +809,11 @@ def redirects():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for fn in (home, services, shop, skills_pages, support, about, proverbs, learn, heritage, contact, terms, privacy, notfound, redirects):
+    for fn in (home, services, shop, club, skills_pages, support, about, proverbs, learn, heritage, contact, terms, privacy, notfound, redirects):
         fn()
     json.dump(PROVERBS, open(os.path.join(OUT, 'proverbs.json'), 'w'), ensure_ascii=False)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
-    pages = ['index.html', 'services.html', 'shop.html', 'skills.html'] + [f"skill-{a['slug']}.html" for a in SKILLS] + ['proverbs.html', 'learn.html', 'heritage.html', 'about.html', 'support.html', 'contact.html', 'terms.html', 'privacy.html']
+    pages = ['index.html', 'services.html', 'shop.html', 'club.html', 'skills.html'] + [f"skill-{a['slug']}.html" for a in SKILLS] + ['proverbs.html', 'learn.html', 'heritage.html', 'about.html', 'support.html', 'contact.html', 'terms.html', 'privacy.html']
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for p in pages:
