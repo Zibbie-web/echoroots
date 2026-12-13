@@ -147,6 +147,9 @@ PRODUCTS = [
     {'id': 'solar', 'name': 'Solar & Backup Power at Home', 'price': 3, 'img': 'img/shop/solar.jpg', 'tag': 'New · Beat load-shedding',
      'blurb': 'Work out your power needs, panels, inverters and batteries in plain language, 3 ready-made system sizes with budgets, avoiding fakes and safe installation.',
      'pages': '17-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Solar & Backup Power at Home ebook'},
+    {'id': 'bakerybiz', 'name': 'Home Bakery Business Masterclass', 'price': 5, 'img': 'img/shop/bakerybiz.jpg', 'tag': 'New · Kitchen Level 3',
+     'blurb': 'From your kitchen to 100 orders a week: cost and price every product, weekly production, equipment upgrades, shops, schools, helpers and cash flow.',
+     'pages': '18-page PDF', 'wa': WA_BOOKS, 'msg': 'Hi, I want the Home Bakery Business Masterclass ebook'},
 ]
 
 # EchoRoots Reading Club levels (same as the WhatsApp bot's CLUB_TIERS). Each level includes the ones below.
@@ -155,7 +158,7 @@ CLUB = [
      'Everyday kitchen money and family favourites.'),
     ('gold', 'Gold', 6, ['poultry', 'soap', 'mushroom', 'rabbit', 'detergent', 'eggs', 'garden', 'peanut', 'bread', 'herbal', 'baobab', 'airev', 'goats', 'pigs', 'solar'],
      'Adds our money-making farm, home business, herbal and AI guides.'),
-    ('diamond', 'Diamond', 10, ['posters', 'cakedeco', 'herbbiz', 'claude', 'braai', 'aibiz', 'poultrypro'],
+    ('diamond', 'Diamond', 10, ['posters', 'cakedeco', 'herbbiz', 'claude', 'braai', 'aibiz', 'poultrypro', 'bakerybiz'],
      'Adds every advanced Level 2 and 3 guide, plus every new book we publish.'),
 ]
 
@@ -180,10 +183,9 @@ PMETA = {
     'herbal': ('Health & Herbal', 'Starter'), 'baobab': ('Health & Herbal', 'Intermediate'), 'herbbiz': ('Health & Herbal', 'Advanced'),
     'posters': ('Heritage & Learning', 'Starter'), 'tsumo-bank': ('Heritage & Learning', 'Starter'),
     'poultrypro': ('Farm Money', 'Advanced'), 'festive': ('Kitchen Money', 'Starter'), 'goats': ('Farm Money', 'Starter'),
-    'pigs': ('Farm Money', 'Starter'), 'solar': ('Home & Energy', 'Starter'),
+    'pigs': ('Farm Money', 'Starter'), 'solar': ('Home & Energy', 'Starter'), 'bakerybiz': ('Kitchen Money', 'Advanced'),
 }
 COMING = [
-    ('Kitchen Money', 'Advanced', 'Home Bakery Business Masterclass', 7, 'From kitchen to registered bakery: 100 orders a week, staff, branding, shops and school contracts.'),
     ('Home Business', 'Advanced', 'Cleaning Products Factory', 7, 'Bulk production, standards, labels and barcodes, supplying supermarkets and building a brand.'),
     ('Heritage & Learning', 'Intermediate', 'Shona Composition Masterclass', 3, 'Plan, write and polish top-mark Shona compositions with model essays and marking guides.'),
     ('Digital Skills', 'Starter', 'Earn Online from Zimbabwe', 3, 'Real ways to earn in US dollars online, getting paid safely and avoiding scams.'),
