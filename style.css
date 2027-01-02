@@ -1,5 +1,5 @@
 :root{
-  --ink:#1a120b; --ink2:#2a1d13; --ink3:#3a2a1d; --cream:#fbf7f0; --paper:#fff; --sand:#f3ebdd;
+  --ink:#0a1540; --ink2:#101f58; --ink3:#25397f; --cream:#fbf7f0; --paper:#fff; --sand:#f3ebdd;
   --copper:#c2611f; --gold:#e9a23b; --sage:#3f5a40; --sky:#9cc2ff;
   --text:#2a1f17; --muted:#6e5d50; --line:#e8dccb;
   --display:"Fraunces",Georgia,"Times New Roman",serif;
@@ -36,7 +36,7 @@ p{margin:0 0 1em}
 .link:hover{text-decoration:underline}
 
 /* header */
-.site-header{position:sticky;top:0;z-index:30;background:rgba(26,18,11,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(8,17,48,.95);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
 .bar{display:flex;align-items:center;gap:1.2rem;min-height:70px}
 .brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;margin-right:auto}
 .brand .word{width:138px}
@@ -130,7 +130,7 @@ p{margin:0 0 1em}
 .prod-meta{font-size:.82rem!important;margin-top:auto}
 .prod-buy{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.6rem}
 .price{font-family:var(--display);font-size:1.7rem;font-weight:700;color:var(--ink)}
-.bundle{display:flex;align-items:center;justify-content:space-between;gap:2rem;background:linear-gradient(135deg,var(--ink),#4a2c17);color:#eadccb;border-radius:20px;padding:2rem 2.2rem;margin-bottom:2.4rem}
+.bundle{display:flex;align-items:center;justify-content:space-between;gap:2rem;background:linear-gradient(120deg,var(--ink),#1f3f93 70%,#c9821f);color:#eadccb;border-radius:20px;padding:2rem 2.2rem;margin-bottom:2.4rem}
 .bundle h2{color:#fff;margin-bottom:.3em}
 .bundle p{margin:0}
 .bundle .eyebrow{color:var(--gold)}
@@ -350,3 +350,21 @@ a.ccard:hover{box-shadow:var(--shadow)}
 .lp-step a{color:inherit;text-decoration:none;border-bottom:1px dotted #bbb}.lp-price{color:#52362a;font-weight:600;font-size:.82rem}
 .lp-step li.soon a{color:#7a6a5c}.lp-soon{display:block;font-size:.72rem;color:#d9822b;font-weight:600}
 .sh-chips{justify-content:center;margin:0 0 1.2rem}
+
+/* ===== EchoRoots look, January 2027: royal blue into golden savanna ===== */
+.hero,.phero{isolation:isolate;background:linear-gradient(180deg,#0a1a52 0%,#1a3c98 30%,#5b4a93 48%,#c06a4a 60%,#eda045 72%,#2a1a12 100%)}
+.hero .rings,.phero .rings{z-index:-2;background:url(img/hero/savanna.jpg) center bottom/cover no-repeat;inset:auto 0 0 0;height:88%;-webkit-mask-image:linear-gradient(180deg,transparent 18%,#000 64%);mask-image:linear-gradient(180deg,transparent 18%,#000 64%)}
+.hero::before,.phero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,16,50,.94) 0%,rgba(7,16,50,.84) 38%,rgba(7,16,50,.34) 66%,rgba(7,16,50,.04) 92%)}
+.hero::after,.phero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:#0a1540 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='14'%3E%3Cpath d='M0 14 12 2 24 14z' fill='%23f2b134'/%3E%3Cpath d='M24 14 36 2 48 14z' fill='%23159a8c'/%3E%3Cpath d='M48 14 60 2 72 14z' fill='%232f62d9'/%3E%3Cpath d='M72 14 84 2 96 14z' fill='%23a0592c'/%3E%3C/svg%3E") repeat-x}
+.phero{padding:3.8rem 0 4.4rem}
+.hero-grid{padding:4.2rem 0 4.9rem}
+.hero h1,.phero h1{color:#fff;letter-spacing:-.015em}
+.hero h1 em{color:#f6c35b}
+.hero .eyebrow.light,.phero .eyebrow.light{color:#f6c35b}
+.hero .lead.light,.phero .lead.light{color:#e9eefc;max-width:56ch}
+.hero-points{color:#dfe6fb}
+.hero .btn:not(.ghost),.phero .btn:not(.ghost),.nav .nav-cta{background:#f2b134;border-color:#f2b134;color:#101a3d}
+.hero .btn:not(.ghost):hover,.phero .btn:not(.ghost):hover,.nav .nav-cta:hover{background:#ffc85a;border-color:#ffc85a;color:#101a3d}
+.nav a,.strip{color:#e3e9fa}.strip span,.site-footer{color:#c3cdec}.submit-box{color:#dfe6fb}.menu-btn span{background:#e3e9fa}
+@media (max-width:860px){.hero .rings,.phero .rings{background-image:url(img/hero/savanna-s.jpg)}.hero::before,.phero::before{background:linear-gradient(180deg,rgba(7,16,50,.86) 0%,rgba(7,16,50,.76) 70%,rgba(7,16,50,.3) 100%)}.hero-grid{padding:2.4rem 0 3.4rem}}
+.phero h1{max-width:24ch;text-wrap:balance}.art-meta,.pvw-mean{color:#c3cdec}.site-footer a{color:#e3e9fa}
