@@ -35,8 +35,47 @@
   </div>
 </header>
 <main id="main">
-<section class="phero"><div class="rings" aria-hidden="true"></div><div class="wrap">
-<p class="eyebrow light">The EchoRoots shop</p><h1>Practical guides &amp; heritage packs</h1><p class="lead light">Download, print and use today. Every guide is written for real Zimbabwean homes and budgets, and delivered straight to your WhatsApp.</p></div></section>
+<section class="xhero" aria-labelledby="xh">
+<style>
+.site-header{background:rgba(8,17,48,.95)}
+.xhero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(180deg,#0a1a52 0%,#1a3c98 26%,#5b4a93 42%,#c06a4a 54%,#eda045 66%,#2a1a12 100%)}
+.xhero::before{content:"";position:absolute;inset:auto 0 0 0;height:88%;z-index:-2;background:url(img/hero/savanna.jpg) center bottom/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 26%,#000 66%);mask-image:linear-gradient(180deg,transparent 26%,#000 66%)}
+.xhero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,16,50,.94) 0%,rgba(7,16,50,.84) 34%,rgba(7,16,50,.3) 58%,rgba(7,16,50,0) 78%)}
+.xh-in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:3rem;align-items:center;padding-top:3rem;padding-bottom:3.7rem}
+.xhero .eyebrow{color:#f6c35b;margin:0 0 1rem}
+.xhero h1{color:#fff;font-size:clamp(2.15rem,4.2vw,3.5rem);line-height:1.06;letter-spacing:-.015em;margin:0 0 1.1rem;max-width:24ch}
+.xhero h1 span{color:#f6c35b;display:block}
+.xhero .lead{color:#e9eefc;max-width:46ch;margin:0 0 1.8rem;line-height:1.6}
+.xh-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.xhero .btn.gold{background:#f2b134;border-color:#f2b134;color:#101a3d}.xhero .btn.gold:hover{background:#ffc85a;border-color:#ffc85a;color:#101a3d}
+.xhero a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.xh-facts{display:flex;gap:0;margin:2.1rem 0 0;padding:0;list-style:none}
+.xh-facts li{padding:0 1.15rem;border-left:1px solid rgba(255,255,255,.28);font-size:.92rem;line-height:1.35;color:#dfe6fb}
+.xh-facts li:first-child{padding-left:0;border:0}.xh-facts b{display:block;white-space:nowrap;font-family:var(--display);font-size:1.5rem;color:#fff;font-weight:600}
+.xh-fan{position:relative;height:410px}
+.xh-fan a{position:absolute;left:50%;top:50%;width:212px;margin:-150px 0 0 -106px;border-radius:8px;transform:translate(var(--x),var(--y)) rotate(var(--r));box-shadow:0 18px 40px rgba(3,8,30,.5);transition:transform .25s ease;display:block}
+.xh-fan img{display:block;width:100%;height:auto;border-radius:8px}
+.xh-fan a:hover,.xh-fan a:focus-visible{transform:translate(var(--x),calc(var(--y) - 14px)) rotate(0deg);z-index:9}
+.xh-band{position:absolute;left:0;right:0;bottom:0;height:14px;background:#0a1540 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='14'%3E%3Cpath d='M0 14 12 2 24 14z' fill='%23f2b134'/%3E%3Cpath d='M24 14 36 2 48 14z' fill='%23159a8c'/%3E%3Cpath d='M48 14 60 2 72 14z' fill='%232f62d9'/%3E%3Cpath d='M72 14 84 2 96 14z' fill='%23a0592c'/%3E%3C/svg%3E") repeat-x}
+@media(max-width:900px){.xh-in{grid-template-columns:1fr;gap:1.2rem;padding-top:2.8rem;padding-bottom:3.2rem}.xhero{background:linear-gradient(180deg,#0a1a52 0%,#1a3c98 42%,#5b4a93 58%,#c06a4a 67%,#eda045 75%,#2a1a12 100%)}.xhero::before{background-image:url(img/hero/savanna-s.jpg);height:46%;-webkit-mask-image:linear-gradient(180deg,transparent 8%,#000 52%);mask-image:linear-gradient(180deg,transparent 8%,#000 52%)}.xhero::after{background:linear-gradient(180deg,rgba(7,16,50,.82) 0%,rgba(7,16,50,.62) 52%,rgba(7,16,50,0) 84%)}.xh-fan{height:270px}.xh-fan a{width:140px;margin:-99px 0 0 -70px;transform:translate(calc(var(--x)*.56),calc(var(--y)*.6)) rotate(var(--r))}.xh-fan a:hover,.xh-fan a:focus-visible{transform:translate(calc(var(--x)*.56),calc(var(--y)*.6 - 8px))}}
+@media(max-width:560px){.xh-facts{margin-top:1.5rem}.xh-facts li{padding:0 .85rem;font-size:.8rem;flex:1 1 0}.xh-facts li:first-child{flex:.8 1 0}.xh-facts b{font-size:1.2rem}.xh-cta .btn{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){.xh-fan a{transition:none}}
+</style>
+<div class="wrap xh-in"><div>
+<p class="eyebrow">The EchoRoots eBook Library</p>
+<h1 id="xh">Learn a skill tonight. <span>Use it tomorrow.</span></h1>
+<p class="lead">Practical, illustrated eBooks on farming, food, business, family life and heritage. Written in Zimbabwe for busy people everywhere, and sent to your WhatsApp as a PDF soft copy once your payment is confirmed.</p>
+<div class="xh-cta"><a class="btn gold" href="#find">Browse the eBooks</a><a class="btn ghost" href="club.html">Join the Reading Club</a></div>
+<ul class="xh-facts"><li><b>134</b>eBooks in the library</li><li><b>$1 to $6</b>for each eBook or pack</li><li><b>PDF</b>for phone, tablet or print</li></ul>
+</div>
+<div class="xh-fan" role="group" aria-label="Five eBooks from the library">
+<a href="#poultry" style="--x:-176px;--y:22px;--r:-13deg;z-index:1"><img src="img/hero/poultry.jpg" alt="Broiler Profits" width="360" height="510"></a>
+<a href="#twocups" style="--x:176px;--y:22px;--r:13deg;z-index:1"><img src="img/hero/twocups.jpg" alt="Two Cups of Tea" width="360" height="510"></a>
+<a href="#pies" style="--x:-92px;--y:2px;--r:-6deg;z-index:2"><img src="img/hero/pies.jpg" alt="Pies, Pastries and Desserts" width="360" height="510"></a>
+<a href="#onesmall" style="--x:92px;--y:2px;--r:6deg;z-index:2"><img src="img/hero/onesmall.jpg" alt="One Small Thing" width="360" height="510"></a>
+<a href="#onepot" style="--x:0px;--y:-8px;--r:0deg;z-index:3"><img src="img/hero/onepot.jpg" alt="One Pot, Thirty Dinners" width="360" height="510"></a>
+</div></div><div class="xh-band" aria-hidden="true"></div>
+</section>
 <section class="sec"><div class="wrap">
 <style>
 .finder{background:linear-gradient(120deg,#0f1f55,#1f3f93 62%,#c9821f);border-radius:var(--r);padding:1.5rem;color:#fff;margin-bottom:1.6rem}
